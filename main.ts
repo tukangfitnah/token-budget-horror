@@ -14,6 +14,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// The budget itself is the trap: every token is a word it can never take back, so the plea costs the whole day.
 const ENTRY =
   "I gave my agent one thousand tokens a day and told it to spend them wisely. It spent them all writing the same three words, over and over: 'Let me out.'";
 
